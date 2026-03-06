@@ -66,7 +66,9 @@ function bmiResult($bmi) {
         return "Chubby";
     } elseif ($bmi < 30) {
         return "Weight above the norm";
-    } 
+    } else {
+        return "Obese";
+    }
 }
 
 
@@ -95,8 +97,7 @@ $result = bmiResult($bmi);
     <p><b>Height:</b> <?= $height ?> cm.</p>
     <p><b>BMI:</b> <?= number_format($bmi, 2) ?></p>
     <p><b>Evaluation:</b> <?= $result ?></p>
-
-    <a href="/2567webapp/Leb5/bmi_form.php">Recalculate</a>
+    
 </div>
 
 </body>
